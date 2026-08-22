@@ -3,7 +3,7 @@ name: Deploy Còdex Viu to GitHub Pages
 on:
   push:
     branches:
-      - main
+      - animic.protein
   workflow_dispatch:
 
 permissions:
