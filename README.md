@@ -1,11 +1,12 @@
-# Còdex Viu — Anímic Protein
+# Còdex Viu — repositori històric
 
-Site pública i instal·lable del Còdex Viu. La branca `animic.protein` es desplega automàticament a GitHub Pages.
+Aquest repositori ja no és el repositori canònic del projecte.
 
-## Versió 2.2
+El Còdex Viu d’Anímic Protein continua a:
 
-- Porta ritual d’entrada
-- Matrix d’estat
-- Herbarium de llavors relacionades
-- Sembra dadaista amb persistència local
-- PWA instal·lable i lectura offline bàsica
+- Repositori canònic: https://github.com/Animic-Protein/Animic-Protein
+- Site pública: https://animic-protein.github.io/Animic-Protein/
+
+La versió 2.2 d’aquest repositori ha estat preservada íntegrament dins `arxiu/C-dex-viu-v2.2` del repositori canònic.
+
+No s’hi haurien de fer nous desenvolupaments.
